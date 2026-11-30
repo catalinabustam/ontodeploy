@@ -8,7 +8,39 @@
   <rdf:Description rdf:about="https://w3id.org/arc/">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Catalog"/>
     <dcterms:title>arc ontologies</dcterms:title>
+    <dcat:dataset rdf:resource="https://w3id.org/arc/arcontology/"/>
     <dcat:dataset rdf:resource="https://w3id.org/arc/testo/"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/arc/arcontology/">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <dcterms:title>ARC SULO Ontology</dcterms:title>
+    <dcterms:description>An SULO OWL ontology for ISARIC ARC  - Analysis and Research Compendiumdata dictionary, built incrementally through the SULO ARC tutorial. Models question classes, form sections, answer-option collections, body-system references, and skos:exactMatch links to SNOMED CT, LOINC, and UMLS, all using SULO upper-level patterns.</dcterms:description>
+    <owl:versionInfo>1.0.1</owl:versionInfo>
+    <dcat:landingPage rdf:resource="https://catalinabustam.github.io/ontodeploy/arcontology/"/>
+    <dcat:distribution rdf:nodeID="dist-arcontology-ttl"/>
+    <dcat:distribution rdf:nodeID="dist-arcontology-jsonld"/>
+    <dcat:distribution rdf:nodeID="dist-arcontology-nt"/>
+    <dcat:distribution rdf:nodeID="dist-arcontology-owl"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="dist-arcontology-ttl">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dcat:downloadURL rdf:resource="https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.ttl"/>
+    <dcat:mediaType>text/turtle</dcat:mediaType>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="dist-arcontology-jsonld">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dcat:downloadURL rdf:resource="https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.jsonld"/>
+    <dcat:mediaType>application/ld+json</dcat:mediaType>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="dist-arcontology-nt">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dcat:downloadURL rdf:resource="https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.nt"/>
+    <dcat:mediaType>application/n-triples</dcat:mediaType>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="dist-arcontology-owl">
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dcat:downloadURL rdf:resource="https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.owl"/>
+    <dcat:mediaType>application/rdf+xml</dcat:mediaType>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/arc/testo/">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>

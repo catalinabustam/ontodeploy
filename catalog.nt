@@ -1,6 +1,28 @@
 <https://w3id.org/arc/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Catalog> .
 <https://w3id.org/arc/> <http://purl.org/dc/terms/title> "arc ontologies" .
+<https://w3id.org/arc/> <http://www.w3.org/ns/dcat#dataset> <https://w3id.org/arc/arcontology/> .
 <https://w3id.org/arc/> <http://www.w3.org/ns/dcat#dataset> <https://w3id.org/arc/testo/> .
+<https://w3id.org/arc/arcontology/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Dataset> .
+<https://w3id.org/arc/arcontology/> <http://purl.org/dc/terms/title> "ARC SULO Ontology" .
+<https://w3id.org/arc/arcontology/> <http://purl.org/dc/terms/description> "An SULO OWL ontology for ISARIC ARC  - Analysis and Research Compendiumdata dictionary, built incrementally through the SULO ARC tutorial. Models question classes, form sections, answer-option collections, body-system references, and skos:exactMatch links to SNOMED CT, LOINC, and UMLS, all using SULO upper-level patterns." .
+<https://w3id.org/arc/arcontology/> <http://www.w3.org/2002/07/owl#versionInfo> "1.0.1" .
+<https://w3id.org/arc/arcontology/> <http://www.w3.org/ns/dcat#landingPage> <https://catalinabustam.github.io/ontodeploy/arcontology/> .
+<https://w3id.org/arc/arcontology/> <http://www.w3.org/ns/dcat#distribution> _:dist-arcontology-ttl .
+<https://w3id.org/arc/arcontology/> <http://www.w3.org/ns/dcat#distribution> _:dist-arcontology-jsonld .
+<https://w3id.org/arc/arcontology/> <http://www.w3.org/ns/dcat#distribution> _:dist-arcontology-nt .
+<https://w3id.org/arc/arcontology/> <http://www.w3.org/ns/dcat#distribution> _:dist-arcontology-owl .
+_:dist-arcontology-ttl <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
+_:dist-arcontology-ttl <http://www.w3.org/ns/dcat#downloadURL> <https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.ttl> .
+_:dist-arcontology-ttl <http://www.w3.org/ns/dcat#mediaType> "text/turtle" .
+_:dist-arcontology-jsonld <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
+_:dist-arcontology-jsonld <http://www.w3.org/ns/dcat#downloadURL> <https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.jsonld> .
+_:dist-arcontology-jsonld <http://www.w3.org/ns/dcat#mediaType> "application/ld+json" .
+_:dist-arcontology-nt <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
+_:dist-arcontology-nt <http://www.w3.org/ns/dcat#downloadURL> <https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.nt> .
+_:dist-arcontology-nt <http://www.w3.org/ns/dcat#mediaType> "application/n-triples" .
+_:dist-arcontology-owl <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
+_:dist-arcontology-owl <http://www.w3.org/ns/dcat#downloadURL> <https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.owl> .
+_:dist-arcontology-owl <http://www.w3.org/ns/dcat#mediaType> "application/rdf+xml" .
 <https://w3id.org/arc/testo/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Dataset> .
 <https://w3id.org/arc/testo/> <http://purl.org/dc/terms/title> "Ontostart Test Ontology" .
 <https://w3id.org/arc/testo/> <http://purl.org/dc/terms/description> "The Ontostart Test Ontology." .

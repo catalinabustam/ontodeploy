@@ -1,5 +1,69 @@
 [
   {
+    "@id": "_:dist-arcontology-jsonld",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.jsonld"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@value": "application/ld+json"
+      }
+    ]
+  },
+  {
+    "@id": "_:dist-arcontology-nt",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.nt"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@value": "application/n-triples"
+      }
+    ]
+  },
+  {
+    "@id": "_:dist-arcontology-owl",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.owl"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@value": "application/rdf+xml"
+      }
+    ]
+  },
+  {
+    "@id": "_:dist-arcontology-ttl",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.ttl"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@value": "text/turtle"
+      }
+    ]
+  },
+  {
     "@id": "_:dist-testo-jsonld",
     "@type": [
       "http://www.w3.org/ns/dcat#Distribution"
@@ -75,7 +139,50 @@
     ],
     "http://www.w3.org/ns/dcat#dataset": [
       {
+        "@id": "https://w3id.org/arc/arcontology/"
+      },
+      {
         "@id": "https://w3id.org/arc/testo/"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/arc/arcontology/",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Dataset"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@value": "An SULO OWL ontology for ISARIC ARC  - Analysis and Research Compendiumdata dictionary, built incrementally through the SULO ARC tutorial. Models question classes, form sections, answer-option collections, body-system references, and skos:exactMatch links to SNOMED CT, LOINC, and UMLS, all using SULO upper-level patterns."
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "ARC SULO Ontology"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#versionInfo": [
+      {
+        "@value": "1.0.1"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#distribution": [
+      {
+        "@id": "_:dist-arcontology-ttl"
+      },
+      {
+        "@id": "_:dist-arcontology-jsonld"
+      },
+      {
+        "@id": "_:dist-arcontology-nt"
+      },
+      {
+        "@id": "_:dist-arcontology-owl"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#landingPage": [
+      {
+        "@id": "https://catalinabustam.github.io/ontodeploy/arcontology/"
       }
     ]
   },

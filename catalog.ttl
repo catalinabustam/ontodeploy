@@ -4,7 +4,26 @@
 
 <https://w3id.org/arc/> a dcat:Catalog ;
     dcterms:title "arc ontologies" ;
-    dcat:dataset <https://w3id.org/arc/testo/> .
+    dcat:dataset <https://w3id.org/arc/arcontology/>,
+        <https://w3id.org/arc/testo/> .
+
+<https://w3id.org/arc/arcontology/> a dcat:Dataset ;
+    dcterms:description "An SULO OWL ontology for ISARIC ARC  - Analysis and Research Compendiumdata dictionary, built incrementally through the SULO ARC tutorial. Models question classes, form sections, answer-option collections, body-system references, and skos:exactMatch links to SNOMED CT, LOINC, and UMLS, all using SULO upper-level patterns." ;
+    dcterms:title "ARC SULO Ontology" ;
+    owl:versionInfo "1.0.1" ;
+    dcat:distribution [ a dcat:Distribution ;
+            dcat:downloadURL <https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.jsonld> ;
+            dcat:mediaType "application/ld+json" ],
+        [ a dcat:Distribution ;
+            dcat:downloadURL <https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.nt> ;
+            dcat:mediaType "application/n-triples" ],
+        [ a dcat:Distribution ;
+            dcat:downloadURL <https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.owl> ;
+            dcat:mediaType "application/rdf+xml" ],
+        [ a dcat:Distribution ;
+            dcat:downloadURL <https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.ttl> ;
+            dcat:mediaType "text/turtle" ] ;
+    dcat:landingPage <https://catalinabustam.github.io/ontodeploy/arcontology/> .
 
 <https://w3id.org/arc/testo/> a dcat:Dataset ;
     dcterms:description "The Ontostart Test Ontology." ;
