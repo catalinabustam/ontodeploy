@@ -29,10 +29,10 @@ skos:notation a owl:AnnotationProperty .
     dcterms:contributor "https://orcid.org/0000-0002-8048-6295"^^xsd:string ;
     dcterms:created "2026-11-30T16:21:55.271899+00:00"^^xsd:string ;
     dcterms:description "An SULO OWL ontology for ISARIC ARC  - Analysis and Research Compendiumdata dictionary, built incrementally through the SULO ARC tutorial. Models question classes, form sections, answer-option collections, body-system references, and skos:exactMatch links to SNOMED CT, LOINC, and UMLS, all using SULO upper-level patterns."^^xsd:string ;
-    dcterms:issued "2026-11-30"^^xsd:string ;
+    dcterms:issued "2026-11-30"^^xsd:date ;
     dcterms:language "http://lexvo.org/id/iso639-1/en"^^xsd:string ;
     dcterms:license "https://creativecommons.org/licenses/by/4.0/"^^xsd:string ;
-    dcterms:modified "2026-11-30T16:21:55.271899+00:00"^^xsd:string ;
+    dcterms:modified "2026-11-30T16:24:58.088816+00:00"^^xsd:dateTime ;
     dcterms:publisher "https://github.com/catalinabustam"^^xsd:string ;
     dcterms:title "ARC SULO Ontology "^^xsd:string ;
     pav:authoredBy "https://orcid.org/0000-0002-8048-6295"^^xsd:string ;
@@ -40,8 +40,8 @@ skos:notation a owl:AnnotationProperty .
     vann:preferredNamespaceUri "https://w3id.org/arc/arcontology/"^^xsd:string ;
     rdfs:comment "An SULO OWL ontology for ISARIC ARC  - Analysis and Research Compendiumdata dictionary, built incrementally through the SULO ARC tutorial. Models question classes, form sections, answer-option collections, body-system references, and skos:exactMatch links to SNOMED CT, LOINC, and UMLS, all using SULO upper-level patterns."^^xsd:string ;
     owl:imports <https://w3id.org/sulo> ;
-    owl:versionIRI <https://w3id.org/arc/arcontology/releases/1.0.0/arc/arcontology.owl> ;
-    owl:versionInfo "1.0.0"^^xsd:string ;
+    owl:versionIRI :1.0.1 ;
+    owl:versionInfo "1.0.1"^^xsd:string ;
     dcat:accessURL "https://w3id.org/arc/arcontology/"^^xsd:string ;
     foaf:homepage "https://github.com/catalinabustam/ontodeploy/arcontology"^^xsd:string ;
     mod:definitionProperty "http://www.w3.org/2000/01/rdf-schema#comment"^^xsd:string ;
@@ -558,11 +558,11 @@ skos:notation a owl:AnnotationProperty .
     rdfs:label "Jaundice"@en ;
     rdfs:comment "Indicate 'Yes', if the patient experienced this at any time during hospitalisation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:hasValue :Gastrointestinal ;
-            owl:onProperty sulo:refersTo ],
-        [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :ComplicationsSection ],
+        [ a owl:Restriction ;
+            owl:hasValue :Gastrointestinal ;
+            owl:onProperty sulo:refersTo ],
         <https://w3id.org/arc/arcontology/questions/Jaundice> ;
     skos:definition "This refers to a clinical manifestation of hyperbilirubinemia, characterized by the yellowish staining of the skin, mucous membrane and/or sclera."@en ;
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C3549846>,
