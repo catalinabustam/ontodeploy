@@ -9,37 +9,41 @@
 
 <https://w3id.org/arc/arcontology/> a dcat:Dataset ;
     dcterms:description "An SULO OWL ontology for ISARIC ARC  - Analysis and Research Compendiumdata dictionary, built incrementally through the SULO ARC tutorial. Models question classes, form sections, answer-option collections, body-system references, and skos:exactMatch links to SNOMED CT, LOINC, and UMLS, all using SULO upper-level patterns." ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:title "ARC SULO Ontology" ;
     owl:versionInfo "1.0.1" ;
     dcat:distribution [ a dcat:Distribution ;
-            dcat:downloadURL <https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.jsonld> ;
-            dcat:mediaType "application/ld+json" ],
+            dcat:downloadURL <https://w3id.org/arc/arcontology/arcontology.jsonld> ;
+            dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> ],
         [ a dcat:Distribution ;
-            dcat:downloadURL <https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.nt> ;
-            dcat:mediaType "application/n-triples" ],
+            dcat:downloadURL <https://w3id.org/arc/arcontology/arcontology.nt> ;
+            dcat:mediaType <https://www.iana.org/assignments/media-types/application/n-triples> ],
         [ a dcat:Distribution ;
-            dcat:downloadURL <https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.owl> ;
-            dcat:mediaType "application/rdf+xml" ],
+            dcat:downloadURL <https://w3id.org/arc/arcontology/arcontology.owl> ;
+            dcat:mediaType <https://www.iana.org/assignments/media-types/application/rdf+xml> ],
         [ a dcat:Distribution ;
-            dcat:downloadURL <https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.ttl> ;
-            dcat:mediaType "text/turtle" ] ;
-    dcat:landingPage <https://catalinabustam.github.io/ontodeploy/arcontology/> .
+            dcat:downloadURL <https://w3id.org/arc/arcontology/arcontology.ttl> ;
+            dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ] ;
+    dcat:landingPage <https://w3id.org/arc/arcontology/> ;
+    dcat:version "1.0.1" .
 
 <https://w3id.org/arc/testo/> a dcat:Dataset ;
     dcterms:description "The Ontostart Test Ontology." ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0> ;
     dcterms:title "Ontostart Test Ontology" ;
     owl:versionInfo "0.0.2" ;
     dcat:distribution [ a dcat:Distribution ;
-            dcat:downloadURL <https://catalinabustam.github.io/ontodeploy/testo/versions/latest/testo.jsonld> ;
-            dcat:mediaType "application/ld+json" ],
+            dcat:downloadURL <https://w3id.org/arc/testo/testo.jsonld> ;
+            dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> ],
         [ a dcat:Distribution ;
-            dcat:downloadURL <https://catalinabustam.github.io/ontodeploy/testo/versions/latest/testo.nt> ;
-            dcat:mediaType "application/n-triples" ],
+            dcat:downloadURL <https://w3id.org/arc/testo/testo.nt> ;
+            dcat:mediaType <https://www.iana.org/assignments/media-types/application/n-triples> ],
         [ a dcat:Distribution ;
-            dcat:downloadURL <https://catalinabustam.github.io/ontodeploy/testo/versions/latest/testo.owl> ;
-            dcat:mediaType "application/rdf+xml" ],
+            dcat:downloadURL <https://w3id.org/arc/testo/testo.owl> ;
+            dcat:mediaType <https://www.iana.org/assignments/media-types/application/rdf+xml> ],
         [ a dcat:Distribution ;
-            dcat:downloadURL <https://catalinabustam.github.io/ontodeploy/testo/versions/latest/testo.ttl> ;
-            dcat:mediaType "text/turtle" ] ;
-    dcat:landingPage <https://catalinabustam.github.io/ontodeploy/testo/> .
+            dcat:downloadURL <https://w3id.org/arc/testo/testo.ttl> ;
+            dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ] ;
+    dcat:landingPage <https://w3id.org/arc/testo/> ;
+    dcat:version "0.0.2" .
 

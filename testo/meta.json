@@ -10,5 +10,6 @@
     "0.0.2"
   ],
   "modified": "2026-11-27T17:09:26.779964+00:00",
-  "source": "https://github.com/catalinabustam/ontodeploy/tree/main/ontologies/testo"
+  "source": "https://github.com/catalinabustam/ontodeploy/tree/main/ontologies/testo",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0"
 }

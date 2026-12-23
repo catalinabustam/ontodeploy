@@ -6,12 +6,12 @@
     ],
     "http://www.w3.org/ns/dcat#downloadURL": [
       {
-        "@id": "https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.jsonld"
+        "@id": "https://w3id.org/arc/arcontology/arcontology.jsonld"
       }
     ],
     "http://www.w3.org/ns/dcat#mediaType": [
       {
-        "@value": "application/ld+json"
+        "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
       }
     ]
   },
@@ -22,12 +22,12 @@
     ],
     "http://www.w3.org/ns/dcat#downloadURL": [
       {
-        "@id": "https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.nt"
+        "@id": "https://w3id.org/arc/arcontology/arcontology.nt"
       }
     ],
     "http://www.w3.org/ns/dcat#mediaType": [
       {
-        "@value": "application/n-triples"
+        "@id": "https://www.iana.org/assignments/media-types/application/n-triples"
       }
     ]
   },
@@ -38,12 +38,12 @@
     ],
     "http://www.w3.org/ns/dcat#downloadURL": [
       {
-        "@id": "https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.owl"
+        "@id": "https://w3id.org/arc/arcontology/arcontology.owl"
       }
     ],
     "http://www.w3.org/ns/dcat#mediaType": [
       {
-        "@value": "application/rdf+xml"
+        "@id": "https://www.iana.org/assignments/media-types/application/rdf+xml"
       }
     ]
   },
@@ -54,12 +54,12 @@
     ],
     "http://www.w3.org/ns/dcat#downloadURL": [
       {
-        "@id": "https://catalinabustam.github.io/ontodeploy/arcontology/versions/latest/arcontology.ttl"
+        "@id": "https://w3id.org/arc/arcontology/arcontology.ttl"
       }
     ],
     "http://www.w3.org/ns/dcat#mediaType": [
       {
-        "@value": "text/turtle"
+        "@id": "https://www.iana.org/assignments/media-types/text/turtle"
       }
     ]
   },
@@ -70,12 +70,12 @@
     ],
     "http://www.w3.org/ns/dcat#downloadURL": [
       {
-        "@id": "https://catalinabustam.github.io/ontodeploy/testo/versions/latest/testo.jsonld"
+        "@id": "https://w3id.org/arc/testo/testo.jsonld"
       }
     ],
     "http://www.w3.org/ns/dcat#mediaType": [
       {
-        "@value": "application/ld+json"
+        "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
       }
     ]
   },
@@ -86,12 +86,12 @@
     ],
     "http://www.w3.org/ns/dcat#downloadURL": [
       {
-        "@id": "https://catalinabustam.github.io/ontodeploy/testo/versions/latest/testo.nt"
+        "@id": "https://w3id.org/arc/testo/testo.nt"
       }
     ],
     "http://www.w3.org/ns/dcat#mediaType": [
       {
-        "@value": "application/n-triples"
+        "@id": "https://www.iana.org/assignments/media-types/application/n-triples"
       }
     ]
   },
@@ -102,12 +102,12 @@
     ],
     "http://www.w3.org/ns/dcat#downloadURL": [
       {
-        "@id": "https://catalinabustam.github.io/ontodeploy/testo/versions/latest/testo.owl"
+        "@id": "https://w3id.org/arc/testo/testo.owl"
       }
     ],
     "http://www.w3.org/ns/dcat#mediaType": [
       {
-        "@value": "application/rdf+xml"
+        "@id": "https://www.iana.org/assignments/media-types/application/rdf+xml"
       }
     ]
   },
@@ -118,12 +118,12 @@
     ],
     "http://www.w3.org/ns/dcat#downloadURL": [
       {
-        "@id": "https://catalinabustam.github.io/ontodeploy/testo/versions/latest/testo.ttl"
+        "@id": "https://w3id.org/arc/testo/testo.ttl"
       }
     ],
     "http://www.w3.org/ns/dcat#mediaType": [
       {
-        "@value": "text/turtle"
+        "@id": "https://www.iana.org/assignments/media-types/text/turtle"
       }
     ]
   },
@@ -156,6 +156,11 @@
         "@value": "An SULO OWL ontology for ISARIC ARC  - Analysis and Research Compendiumdata dictionary, built incrementally through the SULO ARC tutorial. Models question classes, form sections, answer-option collections, body-system references, and skos:exactMatch links to SNOMED CT, LOINC, and UMLS, all using SULO upper-level patterns."
       }
     ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
     "http://purl.org/dc/terms/title": [
       {
         "@value": "ARC SULO Ontology"
@@ -182,7 +187,12 @@
     ],
     "http://www.w3.org/ns/dcat#landingPage": [
       {
-        "@id": "https://catalinabustam.github.io/ontodeploy/arcontology/"
+        "@id": "https://w3id.org/arc/arcontology/"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#version": [
+      {
+        "@value": "1.0.1"
       }
     ]
   },
@@ -194,6 +204,11 @@
     "http://purl.org/dc/terms/description": [
       {
         "@value": "The Ontostart Test Ontology."
+      }
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://creativecommons.org/publicdomain/zero/1.0"
       }
     ],
     "http://purl.org/dc/terms/title": [
@@ -222,7 +237,12 @@
     ],
     "http://www.w3.org/ns/dcat#landingPage": [
       {
-        "@id": "https://catalinabustam.github.io/ontodeploy/testo/"
+        "@id": "https://w3id.org/arc/testo/"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#version": [
+      {
+        "@value": "0.0.2"
       }
     ]
   }
