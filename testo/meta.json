@@ -4,12 +4,13 @@
   "status": "stable",
   "title": "Ontostart Test Ontology",
   "description": "The Ontostart Test Ontology.",
-  "iri": "https://w3id.org/arc/testo/",
-  "version": "0.0.2",
+  "iri": "https://w3id.org/isaricarc/testo/",
+  "version": "0.0.3",
   "versions": [
+    "0.0.3",
     "0.0.2"
   ],
-  "modified": "2026-11-27T17:09:26.779964+00:00",
+  "modified": "2026-12-28T15:17:21.611943+00:00",
   "source": "https://github.com/catalinabustam/ontodeploy/tree/main/ontologies/testo",
   "license": "https://creativecommons.org/publicdomain/zero/1.0"
 }

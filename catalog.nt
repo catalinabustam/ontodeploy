@@ -1,50 +1,50 @@
-<https://w3id.org/arc/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Catalog> .
-<https://w3id.org/arc/> <http://purl.org/dc/terms/title> "arc ontologies" .
-<https://w3id.org/arc/> <http://www.w3.org/ns/dcat#dataset> <https://w3id.org/arc/arcontology/> .
-<https://w3id.org/arc/> <http://www.w3.org/ns/dcat#dataset> <https://w3id.org/arc/testo/> .
-<https://w3id.org/arc/arcontology/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Dataset> .
-<https://w3id.org/arc/arcontology/> <http://purl.org/dc/terms/title> "ARC SULO Ontology" .
-<https://w3id.org/arc/arcontology/> <http://purl.org/dc/terms/description> "An SULO OWL ontology for ISARIC ARC  - Analysis and Research Compendiumdata dictionary, built incrementally through the SULO ARC tutorial. Models question classes, form sections, answer-option collections, body-system references, and skos:exactMatch links to SNOMED CT, LOINC, and UMLS, all using SULO upper-level patterns." .
-<https://w3id.org/arc/arcontology/> <http://www.w3.org/2002/07/owl#versionInfo> "1.0.1" .
-<https://w3id.org/arc/arcontology/> <http://www.w3.org/ns/dcat#version> "1.0.1" .
-<https://w3id.org/arc/arcontology/> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
-<https://w3id.org/arc/arcontology/> <http://www.w3.org/ns/dcat#landingPage> <https://w3id.org/arc/arcontology/> .
-<https://w3id.org/arc/arcontology/> <http://www.w3.org/ns/dcat#distribution> _:dist-arcontology-ttl .
-<https://w3id.org/arc/arcontology/> <http://www.w3.org/ns/dcat#distribution> _:dist-arcontology-jsonld .
-<https://w3id.org/arc/arcontology/> <http://www.w3.org/ns/dcat#distribution> _:dist-arcontology-nt .
-<https://w3id.org/arc/arcontology/> <http://www.w3.org/ns/dcat#distribution> _:dist-arcontology-owl .
+<https://w3id.org/isaricarc/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Catalog> .
+<https://w3id.org/isaricarc/> <http://purl.org/dc/terms/title> "isaricarc ontologies" .
+<https://w3id.org/isaricarc/> <http://www.w3.org/ns/dcat#dataset> <https://w3id.org/isaricarc/arcontology/> .
+<https://w3id.org/isaricarc/> <http://www.w3.org/ns/dcat#dataset> <https://w3id.org/isaricarc/testo/> .
+<https://w3id.org/isaricarc/arcontology/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Dataset> .
+<https://w3id.org/isaricarc/arcontology/> <http://purl.org/dc/terms/title> "ARC SULO Ontology" .
+<https://w3id.org/isaricarc/arcontology/> <http://purl.org/dc/terms/description> "An SULO OWL ontology for ISARIC ARC  - Analysis and Research Compendiumdata dictionary, built incrementally through the SULO ARC tutorial. Models question classes, form sections, answer-option collections, body-system references, and skos:exactMatch links to SNOMED CT, LOINC, and UMLS, all using SULO upper-level patterns." .
+<https://w3id.org/isaricarc/arcontology/> <http://www.w3.org/2002/07/owl#versionInfo> "1.0.2" .
+<https://w3id.org/isaricarc/arcontology/> <http://www.w3.org/ns/dcat#version> "1.0.2" .
+<https://w3id.org/isaricarc/arcontology/> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
+<https://w3id.org/isaricarc/arcontology/> <http://www.w3.org/ns/dcat#landingPage> <https://w3id.org/isaricarc/arcontology/> .
+<https://w3id.org/isaricarc/arcontology/> <http://www.w3.org/ns/dcat#distribution> _:dist-arcontology-ttl .
+<https://w3id.org/isaricarc/arcontology/> <http://www.w3.org/ns/dcat#distribution> _:dist-arcontology-jsonld .
+<https://w3id.org/isaricarc/arcontology/> <http://www.w3.org/ns/dcat#distribution> _:dist-arcontology-nt .
+<https://w3id.org/isaricarc/arcontology/> <http://www.w3.org/ns/dcat#distribution> _:dist-arcontology-owl .
 _:dist-arcontology-ttl <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
-_:dist-arcontology-ttl <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/arc/arcontology/arcontology.ttl> .
+_:dist-arcontology-ttl <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/isaricarc/arcontology/arcontology.ttl> .
 _:dist-arcontology-ttl <http://www.w3.org/ns/dcat#mediaType> <https://www.iana.org/assignments/media-types/text/turtle> .
 _:dist-arcontology-jsonld <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
-_:dist-arcontology-jsonld <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/arc/arcontology/arcontology.jsonld> .
+_:dist-arcontology-jsonld <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/isaricarc/arcontology/arcontology.jsonld> .
 _:dist-arcontology-jsonld <http://www.w3.org/ns/dcat#mediaType> <https://www.iana.org/assignments/media-types/application/ld+json> .
 _:dist-arcontology-nt <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
-_:dist-arcontology-nt <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/arc/arcontology/arcontology.nt> .
+_:dist-arcontology-nt <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/isaricarc/arcontology/arcontology.nt> .
 _:dist-arcontology-nt <http://www.w3.org/ns/dcat#mediaType> <https://www.iana.org/assignments/media-types/application/n-triples> .
 _:dist-arcontology-owl <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
-_:dist-arcontology-owl <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/arc/arcontology/arcontology.owl> .
+_:dist-arcontology-owl <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/isaricarc/arcontology/arcontology.owl> .
 _:dist-arcontology-owl <http://www.w3.org/ns/dcat#mediaType> <https://www.iana.org/assignments/media-types/application/rdf+xml> .
-<https://w3id.org/arc/testo/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Dataset> .
-<https://w3id.org/arc/testo/> <http://purl.org/dc/terms/title> "Ontostart Test Ontology" .
-<https://w3id.org/arc/testo/> <http://purl.org/dc/terms/description> "The Ontostart Test Ontology." .
-<https://w3id.org/arc/testo/> <http://www.w3.org/2002/07/owl#versionInfo> "0.0.2" .
-<https://w3id.org/arc/testo/> <http://www.w3.org/ns/dcat#version> "0.0.2" .
-<https://w3id.org/arc/testo/> <http://purl.org/dc/terms/license> <https://creativecommons.org/publicdomain/zero/1.0> .
-<https://w3id.org/arc/testo/> <http://www.w3.org/ns/dcat#landingPage> <https://w3id.org/arc/testo/> .
-<https://w3id.org/arc/testo/> <http://www.w3.org/ns/dcat#distribution> _:dist-testo-ttl .
-<https://w3id.org/arc/testo/> <http://www.w3.org/ns/dcat#distribution> _:dist-testo-jsonld .
-<https://w3id.org/arc/testo/> <http://www.w3.org/ns/dcat#distribution> _:dist-testo-nt .
-<https://w3id.org/arc/testo/> <http://www.w3.org/ns/dcat#distribution> _:dist-testo-owl .
+<https://w3id.org/isaricarc/testo/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Dataset> .
+<https://w3id.org/isaricarc/testo/> <http://purl.org/dc/terms/title> "Ontostart Test Ontology" .
+<https://w3id.org/isaricarc/testo/> <http://purl.org/dc/terms/description> "The Ontostart Test Ontology." .
+<https://w3id.org/isaricarc/testo/> <http://www.w3.org/2002/07/owl#versionInfo> "0.0.3" .
+<https://w3id.org/isaricarc/testo/> <http://www.w3.org/ns/dcat#version> "0.0.3" .
+<https://w3id.org/isaricarc/testo/> <http://purl.org/dc/terms/license> <https://creativecommons.org/publicdomain/zero/1.0> .
+<https://w3id.org/isaricarc/testo/> <http://www.w3.org/ns/dcat#landingPage> <https://w3id.org/isaricarc/testo/> .
+<https://w3id.org/isaricarc/testo/> <http://www.w3.org/ns/dcat#distribution> _:dist-testo-ttl .
+<https://w3id.org/isaricarc/testo/> <http://www.w3.org/ns/dcat#distribution> _:dist-testo-jsonld .
+<https://w3id.org/isaricarc/testo/> <http://www.w3.org/ns/dcat#distribution> _:dist-testo-nt .
+<https://w3id.org/isaricarc/testo/> <http://www.w3.org/ns/dcat#distribution> _:dist-testo-owl .
 _:dist-testo-ttl <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
-_:dist-testo-ttl <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/arc/testo/testo.ttl> .
+_:dist-testo-ttl <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/isaricarc/testo/testo.ttl> .
 _:dist-testo-ttl <http://www.w3.org/ns/dcat#mediaType> <https://www.iana.org/assignments/media-types/text/turtle> .
 _:dist-testo-jsonld <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
-_:dist-testo-jsonld <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/arc/testo/testo.jsonld> .
+_:dist-testo-jsonld <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/isaricarc/testo/testo.jsonld> .
 _:dist-testo-jsonld <http://www.w3.org/ns/dcat#mediaType> <https://www.iana.org/assignments/media-types/application/ld+json> .
 _:dist-testo-nt <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
-_:dist-testo-nt <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/arc/testo/testo.nt> .
+_:dist-testo-nt <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/isaricarc/testo/testo.nt> .
 _:dist-testo-nt <http://www.w3.org/ns/dcat#mediaType> <https://www.iana.org/assignments/media-types/application/n-triples> .
 _:dist-testo-owl <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
-_:dist-testo-owl <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/arc/testo/testo.owl> .
+_:dist-testo-owl <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/isaricarc/testo/testo.owl> .
 _:dist-testo-owl <http://www.w3.org/ns/dcat#mediaType> <https://www.iana.org/assignments/media-types/application/rdf+xml> .

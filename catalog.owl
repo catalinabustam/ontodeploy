@@ -5,20 +5,20 @@
    xmlns:owl="http://www.w3.org/2002/07/owl#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/arc/">
+  <rdf:Description rdf:about="https://w3id.org/isaricarc/">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Catalog"/>
-    <dcterms:title>arc ontologies</dcterms:title>
-    <dcat:dataset rdf:resource="https://w3id.org/arc/arcontology/"/>
-    <dcat:dataset rdf:resource="https://w3id.org/arc/testo/"/>
+    <dcterms:title>isaricarc ontologies</dcterms:title>
+    <dcat:dataset rdf:resource="https://w3id.org/isaricarc/arcontology/"/>
+    <dcat:dataset rdf:resource="https://w3id.org/isaricarc/testo/"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/arc/arcontology/">
+  <rdf:Description rdf:about="https://w3id.org/isaricarc/arcontology/">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
     <dcterms:title>ARC SULO Ontology</dcterms:title>
     <dcterms:description>An SULO OWL ontology for ISARIC ARC  - Analysis and Research Compendiumdata dictionary, built incrementally through the SULO ARC tutorial. Models question classes, form sections, answer-option collections, body-system references, and skos:exactMatch links to SNOMED CT, LOINC, and UMLS, all using SULO upper-level patterns.</dcterms:description>
-    <owl:versionInfo>1.0.1</owl:versionInfo>
-    <dcat:version>1.0.1</dcat:version>
+    <owl:versionInfo>1.0.2</owl:versionInfo>
+    <dcat:version>1.0.2</dcat:version>
     <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <dcat:landingPage rdf:resource="https://w3id.org/arc/arcontology/"/>
+    <dcat:landingPage rdf:resource="https://w3id.org/isaricarc/arcontology/"/>
     <dcat:distribution rdf:nodeID="dist-arcontology-ttl"/>
     <dcat:distribution rdf:nodeID="dist-arcontology-jsonld"/>
     <dcat:distribution rdf:nodeID="dist-arcontology-nt"/>
@@ -26,32 +26,32 @@
   </rdf:Description>
   <rdf:Description rdf:nodeID="dist-arcontology-ttl">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dcat:downloadURL rdf:resource="https://w3id.org/arc/arcontology/arcontology.ttl"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/isaricarc/arcontology/arcontology.ttl"/>
     <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/turtle"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="dist-arcontology-jsonld">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dcat:downloadURL rdf:resource="https://w3id.org/arc/arcontology/arcontology.jsonld"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/isaricarc/arcontology/arcontology.jsonld"/>
     <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/ld+json"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="dist-arcontology-nt">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dcat:downloadURL rdf:resource="https://w3id.org/arc/arcontology/arcontology.nt"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/isaricarc/arcontology/arcontology.nt"/>
     <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/n-triples"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="dist-arcontology-owl">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dcat:downloadURL rdf:resource="https://w3id.org/arc/arcontology/arcontology.owl"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/isaricarc/arcontology/arcontology.owl"/>
     <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/rdf+xml"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/arc/testo/">
+  <rdf:Description rdf:about="https://w3id.org/isaricarc/testo/">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
     <dcterms:title>Ontostart Test Ontology</dcterms:title>
     <dcterms:description>The Ontostart Test Ontology.</dcterms:description>
-    <owl:versionInfo>0.0.2</owl:versionInfo>
-    <dcat:version>0.0.2</dcat:version>
+    <owl:versionInfo>0.0.3</owl:versionInfo>
+    <dcat:version>0.0.3</dcat:version>
     <dcterms:license rdf:resource="https://creativecommons.org/publicdomain/zero/1.0"/>
-    <dcat:landingPage rdf:resource="https://w3id.org/arc/testo/"/>
+    <dcat:landingPage rdf:resource="https://w3id.org/isaricarc/testo/"/>
     <dcat:distribution rdf:nodeID="dist-testo-ttl"/>
     <dcat:distribution rdf:nodeID="dist-testo-jsonld"/>
     <dcat:distribution rdf:nodeID="dist-testo-nt"/>
@@ -59,22 +59,22 @@
   </rdf:Description>
   <rdf:Description rdf:nodeID="dist-testo-ttl">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dcat:downloadURL rdf:resource="https://w3id.org/arc/testo/testo.ttl"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/isaricarc/testo/testo.ttl"/>
     <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/text/turtle"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="dist-testo-jsonld">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dcat:downloadURL rdf:resource="https://w3id.org/arc/testo/testo.jsonld"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/isaricarc/testo/testo.jsonld"/>
     <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/ld+json"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="dist-testo-nt">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dcat:downloadURL rdf:resource="https://w3id.org/arc/testo/testo.nt"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/isaricarc/testo/testo.nt"/>
     <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/n-triples"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="dist-testo-owl">
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
-    <dcat:downloadURL rdf:resource="https://w3id.org/arc/testo/testo.owl"/>
+    <dcat:downloadURL rdf:resource="https://w3id.org/isaricarc/testo/testo.owl"/>
     <dcat:mediaType rdf:resource="https://www.iana.org/assignments/media-types/application/rdf+xml"/>
   </rdf:Description>
 </rdf:RDF>

@@ -9,7 +9,7 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix testo: <https://w3id.org/arc/testo/> .
+@prefix testo: <https://w3id.org/isaricarc/testo/> .
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
@@ -68,18 +68,20 @@ testo: a owl:Ontology ;
     dcterms:alternative "TESTO"@en ;
     dcterms:bibliographicCitation "Unpublished"@en ;
     dcterms:created "2026-11-27T17:09:26.779964+00:00"^^xsd:dateTime ;
-    dcterms:issued "2026-11-27"^^xsd:date ;
+    dcterms:issued "2026-12-28"^^xsd:date ;
     dcterms:language <http://lexvo.org/id/iso639-1/en> ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0> ;
-    dcterms:modified "2026-11-27T17:09:26.779964+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-28T15:17:21.611943+00:00"^^xsd:dateTime ;
     dcterms:title "Ontostart Test Ontology"@en ;
     vann:preferredNamespacePrefix "testo" ;
     vann:preferredNamespaceUri testo: ;
     rdfs:comment "The Ontostart Test Ontology."@en ;
+    owl:backwardCompatibleWith testo:0.0.2 ;
     owl:imports <https://w3id.org/sulo/> ;
-    owl:versionIRI testo:0.0.2 ;
-    owl:versionInfo "0.0.2"^^xsd:string ;
-    dcat:accessURL <https://w3id.org/arc/testo/versions/latest/testo.ttl> ;
+    owl:priorVersion testo:0.0.2 ;
+    owl:versionIRI testo:0.0.3 ;
+    owl:versionInfo "0.0.3"^^xsd:string ;
+    dcat:accessURL <https://w3id.org/isaricarc/testo/versions/latest/testo.ttl> ;
     mod:definitionProperty rdfs:comment ;
     mod:hasRepresentationLanguage omv:OWL ;
     mod:hasSyntax <http://www.w3.org/ns/formats/Turtle> ;
