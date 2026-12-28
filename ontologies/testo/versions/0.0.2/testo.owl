@@ -14,7 +14,7 @@
   <rdf:Description rdf:about="https://schema.org/includedInDataCatalog">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/arc/testo/">
+  <rdf:Description rdf:about="https://w3id.org/isaricarc/testo/">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
     <rdfs:label xml:lang="en">Ontostart Test Ontology</rdfs:label>
     <dcterms:alternative xml:lang="en">TESTO</dcterms:alternative>
@@ -26,12 +26,12 @@
     <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-11-27T17:09:26.779964+00:00</dcterms:modified>
     <dcterms:title xml:lang="en">Ontostart Test Ontology</dcterms:title>
     <vann:preferredNamespacePrefix>testo</vann:preferredNamespacePrefix>
-    <vann:preferredNamespaceUri rdf:resource="https://w3id.org/arc/testo/"/>
+    <vann:preferredNamespaceUri rdf:resource="https://w3id.org/isaricarc/testo/"/>
     <rdfs:comment xml:lang="en">The Ontostart Test Ontology.</rdfs:comment>
     <owl:imports rdf:resource="https://w3id.org/sulo/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/arc/testo/0.0.2"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/isaricarc/testo/0.0.2"/>
     <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0.0.2</owl:versionInfo>
-    <dcat:accessURL rdf:resource="https://w3id.org/arc/testo/versions/latest/testo.ttl"/>
+    <dcat:accessURL rdf:resource="https://w3id.org/isaricarc/testo/versions/latest/testo.ttl"/>
     <mod:definitionProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
     <mod:hasRepresentationLanguage rdf:resource="http://omv.ontoware.org/2005/05/ontology#OWL"/>
     <mod:hasSyntax rdf:resource="http://www.w3.org/ns/formats/Turtle"/>
