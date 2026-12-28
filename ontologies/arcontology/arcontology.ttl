@@ -29,10 +29,10 @@ skos:notation a owl:AnnotationProperty .
     dcterms:contributor "https://orcid.org/0000-0002-8048-6295"^^xsd:string ;
     dcterms:created "2026-12-28T14:31:56.804736+00:00"^^xsd:string ;
     dcterms:description "An SULO OWL ontology for ISARIC ARC  - Analysis and Research Compendiumdata dictionary, built incrementally through the SULO ARC tutorial. Models question classes, form sections, answer-option collections, body-system references, and skos:exactMatch links to SNOMED CT, LOINC, and UMLS, all using SULO upper-level patterns."^^xsd:string ;
-    dcterms:issued "2026-12-28"^^xsd:string ;
+    dcterms:issued "2026-12-28"^^xsd:date ;
     dcterms:language "http://lexvo.org/id/iso639-1/en"^^xsd:string ;
     dcterms:license "https://creativecommons.org/licenses/by/4.0/"^^xsd:string ;
-    dcterms:modified "2026-12-28T14:31:56.804736+00:00"^^xsd:string ;
+    dcterms:modified "2026-12-28T15:18:11.784392+00:00"^^xsd:dateTime ;
     dcterms:publisher "https://github.com/catalinabustam"^^xsd:string ;
     dcterms:title "ARC SULO Ontology "^^xsd:string ;
     pav:authoredBy "https://orcid.org/0000-0002-8048-6295"^^xsd:string ;
@@ -40,8 +40,10 @@ skos:notation a owl:AnnotationProperty .
     vann:preferredNamespaceUri "https://w3id.org/isaricarc/arcontology/"^^xsd:string ;
     rdfs:comment "An SULO OWL ontology for ISARIC ARC  - Analysis and Research Compendiumdata dictionary, built incrementally through the SULO ARC tutorial. Models question classes, form sections, answer-option collections, body-system references, and skos:exactMatch links to SNOMED CT, LOINC, and UMLS, all using SULO upper-level patterns."^^xsd:string ;
     owl:imports <https://w3id.org/sulo> ;
-    owl:versionIRI <https://w3id.org/isaricarc/arcontology/releases/1.0.0/isaricarc/arcontology.owl> ;
-    owl:versionInfo "1.0.0"^^xsd:string ;
+    owl:incompatibleWith :1.0.1 ;
+    owl:priorVersion :1.0.1 ;
+    owl:versionIRI :1.0.2 ;
+    owl:versionInfo "1.0.2"^^xsd:string ;
     dcat:accessURL "https://w3id.org/isaricarc/arcontology/"^^xsd:string ;
     foaf:homepage "https://github.com/catalinabustam/ontodeploy/arcontology"^^xsd:string ;
     mod:definitionProperty "http://www.w3.org/2000/01/rdf-schema#comment"^^xsd:string ;
@@ -58,6 +60,21 @@ skos:notation a owl:AnnotationProperty .
             owl:someValuesFrom :LaboratoryResultsSection ],
         [ a owl:Restriction ;
             owl:onProperty sulo:hasDirectPart ;
+            owl:someValuesFrom :VitalSignsAndAssessmentsSection ],
+        [ a owl:Restriction ;
+            owl:onProperty sulo:hasDirectPart ;
+            owl:someValuesFrom :RespiratorySupportSection ],
+        [ a owl:Restriction ;
+            owl:onProperty sulo:hasDirectPart ;
+            owl:someValuesFrom :SymptomsSection ],
+        [ a owl:Restriction ;
+            owl:onProperty sulo:hasDirectPart ;
+            owl:someValuesFrom :AdvancedCareInterventionsSection ],
+        [ a owl:Restriction ;
+            owl:onProperty sulo:hasDirectPart ;
+            owl:someValuesFrom :TreatmentsAndInterventionsSection ],
+        [ a owl:Restriction ;
+            owl:onProperty sulo:hasDirectPart ;
             owl:someValuesFrom :SignsSection ],
         [ a owl:Restriction ;
             owl:onProperty sulo:hasDirectPart ;
@@ -80,21 +97,6 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:onProperty sulo:hasDirectPart ;
             owl:someValuesFrom :AdvancedCareInterventionsSection ],
-        [ a owl:Restriction ;
-            owl:onProperty sulo:hasDirectPart ;
-            owl:someValuesFrom :VitalSignsAndAssessmentsSection ],
-        [ a owl:Restriction ;
-            owl:onProperty sulo:hasDirectPart ;
-            owl:someValuesFrom :RespiratorySupportSection ],
-        [ a owl:Restriction ;
-            owl:onProperty sulo:hasDirectPart ;
-            owl:someValuesFrom :SymptomsSection ],
-        [ a owl:Restriction ;
-            owl:onProperty sulo:hasDirectPart ;
-            owl:someValuesFrom :AdvancedCareInterventionsSection ],
-        [ a owl:Restriction ;
-            owl:onProperty sulo:hasDirectPart ;
-            owl:someValuesFrom :TreatmentsAndInterventionsSection ],
         :ARCForm ;
     owl:equivalentClass [ a owl:Class ;
             owl:intersectionOf ( :ARCForm [ a owl:Restriction ;
@@ -318,9 +320,6 @@ skos:notation a owl:AnnotationProperty .
     rdfs:label "Participant Identification Number (PIN)"@en ;
     rdfs:comment "Write the Participant Identification Number (PIN)."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:onProperty sulo:isPartOf ;
-            owl:someValuesFrom :DiseaseCRFDengue ],
-        [ a owl:Restriction ;
             owl:onProperty sulo:hasValue ;
             owl:someValuesFrom xsd:string ],
         [ a owl:Restriction ;
@@ -368,6 +367,9 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:onProperty sulo:hasValue ;
             owl:someValuesFrom xsd:string ],
+        [ a owl:Restriction ;
+            owl:onProperty sulo:isPartOf ;
+            owl:someValuesFrom :DiseaseCRFDengue ],
         sulo:InformationObject ;
     skos:definition "The Participant Identification Number or PIN is a unique number used to identify the patient's (participant's) data."@en ;
     skos:notation "subjid"^^xsd:string .
@@ -3383,9 +3385,6 @@ skos:notation a owl:AnnotationProperty .
     rdfs:comment "Enter the time of admission to your site. (Use 24-hour format (00:00 - 24:00 hours))"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
-            owl:someValuesFrom :DiseaseCRFDengue ],
-        [ a owl:Restriction ;
-            owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :ALLARC ],
         [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
@@ -3396,6 +3395,9 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :OnsetAndPresentationSection ],
+        [ a owl:Restriction ;
+            owl:onProperty sulo:isPartOf ;
+            owl:someValuesFrom :DiseaseCRFDengue ],
         :DateQuestion ;
     skos:definition "This refers to admission of the patient to your site for the current illness."@en ;
     skos:notation "pres_adm_time"^^xsd:string .
