@@ -1,4 +1,4 @@
-@prefix : <https://w3id.org/arc/arcontology/> .
+@prefix : <https://w3id.org/isaricarc/arcontology/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
@@ -37,12 +37,12 @@ skos:notation a owl:AnnotationProperty .
     dcterms:title "ARC SULO Ontology "^^xsd:string ;
     pav:authoredBy "https://orcid.org/0000-0002-8048-6295"^^xsd:string ;
     vann:preferredNamespacePrefix "arcontology"^^xsd:string ;
-    vann:preferredNamespaceUri "https://w3id.org/arc/arcontology/"^^xsd:string ;
+    vann:preferredNamespaceUri "https://w3id.org/isaricarc/arcontology/"^^xsd:string ;
     rdfs:comment "An SULO OWL ontology for ISARIC ARC  - Analysis and Research Compendiumdata dictionary, built incrementally through the SULO ARC tutorial. Models question classes, form sections, answer-option collections, body-system references, and skos:exactMatch links to SNOMED CT, LOINC, and UMLS, all using SULO upper-level patterns."^^xsd:string ;
     owl:imports <https://w3id.org/sulo> ;
     owl:versionIRI :1.0.1 ;
     owl:versionInfo "1.0.1"^^xsd:string ;
-    dcat:accessURL "https://w3id.org/arc/arcontology/"^^xsd:string ;
+    dcat:accessURL "https://w3id.org/isaricarc/arcontology/"^^xsd:string ;
     foaf:homepage "https://github.com/catalinabustam/ontodeploy/arcontology"^^xsd:string ;
     mod:definitionProperty "http://www.w3.org/2000/01/rdf-schema#comment"^^xsd:string ;
     mod:hasRepresentationLanguage "http://omv.ontoware.org/2005/05/ontology#OWL"^^xsd:string ;
@@ -213,7 +213,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "The Participant Identification Number or PIN is a unique number used to identify the patient's (participant's) data."@en ;
     skos:notation "subjid"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/AdsignAnaemia> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/AdsignAnaemia> a owl:Class ;
     rdfs:label "Anaemia"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -222,13 +222,13 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :SignsOnAdmissionSection ],
-        <https://w3id.org/arc/arcontology/questions/Anaemia> ;
+        <https://w3id.org/isaricarc/arcontology/questions/Anaemia> ;
     skos:definition "This refers to a reduction in the number of red blood cells, the amount of hemoglobin, and/or the volume of packed red blood cells. Common manifestations include pallor, fatigue, dizziness, shortness of breath, and tachycardia."@en ;
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C0002871>,
         <http://snomed.info/id/271737000> ;
     skos:notation "adsign_anaemia"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/AdsignApnoea> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/AdsignApnoea> a owl:Class ;
     rdfs:label "Apnoea"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -237,13 +237,13 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:hasValue :Respiratory ;
             owl:onProperty sulo:refersTo ],
-        <https://w3id.org/arc/arcontology/questions/Apnoea> ;
+        <https://w3id.org/isaricarc/arcontology/questions/Apnoea> ;
     skos:definition "Defined as a transient absence in spontaneous respiration."@en ;
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C0003578>,
         <http://snomed.info/id/1023001> ;
     skos:notation "adsign_apnoea"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/AdsignArrhythmia> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/AdsignArrhythmia> a owl:Class ;
     rdfs:label "Cardiac arrhythmia"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -252,13 +252,13 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :SignsOnAdmissionSection ],
-        <https://w3id.org/arc/arcontology/questions/CardiacArrhythmia> ;
+        <https://w3id.org/isaricarc/arcontology/questions/CardiacArrhythmia> ;
     skos:definition "Refers to an abnormality in rhythm of heartbeat, including rate, regularity, and/or sequence of activation abnormalities"@en ;
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C0003811>,
         <http://snomed.info/id/698247007> ;
     skos:notation "adsign_arrhythmia"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/AdsignConjunctiv> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/AdsignConjunctiv> a owl:Class ;
     rdfs:label "Conjunctivitis"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -267,13 +267,13 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :SignsOnAdmissionSection ],
-        <https://w3id.org/arc/arcontology/questions/Conjunctivitis> ;
+        <https://w3id.org/isaricarc/arcontology/questions/Conjunctivitis> ;
     skos:definition "Defined as inflammation of the conjunctiva"@en ;
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C4011653>,
         <http://snomed.info/id/9826008> ;
     skos:notation "adsign_conjunctiv"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/AdsignJaund> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/AdsignJaund> a owl:Class ;
     rdfs:label "Jaundice"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -282,13 +282,13 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :SignsOnAdmissionSection ],
-        <https://w3id.org/arc/arcontology/questions/Jaundice> ;
+        <https://w3id.org/isaricarc/arcontology/questions/Jaundice> ;
     skos:definition "Defined as a clinical manifestation of hyperbilirubinemia, characterized by the yellowish staining of the skin, mucous membrane and/or sclera."@en ;
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C3549846>,
         <http://snomed.info/id/18165001> ;
     skos:notation "adsign_jaund"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/AdsymCough> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/AdsymCough> a owl:Class ;
     rdfs:label "Cough"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -303,7 +303,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/49727002> ;
     skos:notation "adsym_cough"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/AdsymDiarrhoea> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/AdsymDiarrhoea> a owl:Class ;
     rdfs:label "Diarrhoea"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -312,13 +312,13 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:hasValue :Gastrointestinal ;
             owl:onProperty sulo:refersTo ],
-        <https://w3id.org/arc/arcontology/questions/Diarrhoea> ;
+        <https://w3id.org/isaricarc/arcontology/questions/Diarrhoea> ;
     skos:definition "Defined as abnormally increased frequency (usually defined as three or more) loose or liquid bowel movement per day (or more frequent passage than is normal for the individual)."@en ;
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C3554472>,
         <http://snomed.info/id/62315008> ;
     skos:notation "adsym_diarrhoea"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/AdsymFever> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/AdsymFever> a owl:Class ;
     rdfs:label "Fever"@en ;
     rdfs:comment "Indicate 'Yes', if the patient experienced this at any time during the date of assessment."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -333,7 +333,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/386661006> ;
     skos:notation "adsym_fever"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/AdsymHeadache> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/AdsymHeadache> a owl:Class ;
     rdfs:label "Headache"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -348,7 +348,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/25064002> ;
     skos:notation "adsym_headache"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/AdsymShortbreat> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/AdsymShortbreat> a owl:Class ;
     rdfs:label "Shortness of breath"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -363,7 +363,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/267036007> ;
     skos:notation "adsym_shortbreat"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/AdsymSkinpallor> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/AdsymSkinpallor> a owl:Class ;
     rdfs:label "Skin pallor"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -372,12 +372,12 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:hasValue :SystemicGeneral ;
             owl:onProperty sulo:refersTo ],
-        <https://w3id.org/arc/arcontology/questions/SkinPallor> ;
+        <https://w3id.org/isaricarc/arcontology/questions/SkinPallor> ;
     skos:definition "This refers to unnatural pale appearance of the skin."@en ;
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C0241137> ;
     skos:notation "adsym_skinpallor"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/AdsymSkinrash> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/AdsymSkinrash> a owl:Class ;
     rdfs:label "Skin rash"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -392,7 +392,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/271807003> ;
     skos:notation "adsym_skinrash"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/AdsymUrine> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/AdsymUrine> a owl:Class ;
     rdfs:label "Urinary retention"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -401,13 +401,13 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :SymptomsOnAdmissionSection ],
-        <https://w3id.org/arc/arcontology/questions/UrinaryRetention> ;
+        <https://w3id.org/isaricarc/arcontology/questions/UrinaryRetention> ;
     skos:definition "Defined as the accumulation of urine within the bladder because of the inability to urinate."@en ;
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C0080274>,
         <http://snomed.info/id/267064002> ;
     skos:notation "adsym_urine"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/AdsymVomit> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/AdsymVomit> a owl:Class ;
     rdfs:label "Vomiting"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -416,13 +416,13 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:hasValue :Gastrointestinal ;
             owl:onProperty sulo:refersTo ],
-        <https://w3id.org/arc/arcontology/questions/Vomiting> ;
+        <https://w3id.org/isaricarc/arcontology/questions/Vomiting> ;
     skos:definition "Defined as the expulsion of the stomach or small intestines through the mouth."@en ;
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C4230730>,
         <http://snomed.info/id/422400008> ;
     skos:notation "adsym_vomit"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/ComorAsthma> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/ComorAsthma> a owl:Class ;
     rdfs:label "Asthma"@en ;
     rdfs:comment "Indicate 'Yes', if this is condition existed prior to admission with this current illness and remains an active medical condition."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -437,7 +437,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/195967001> ;
     skos:notation "comor_asthma"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/ComorChrkidney> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/ComorChrkidney> a owl:Class ;
     rdfs:label "Chronic kidney disease"@en ;
     rdfs:comment "Indicate 'Yes', if this is condition existed prior to admission with this current illness and remains an active medical condition."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -452,7 +452,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/709044004> ;
     skos:notation "comor_chrkidney"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/ComorDiabetes> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/ComorDiabetes> a owl:Class ;
     rdfs:label "Diabetes mellitus"@en ;
     rdfs:comment "Indicate 'Yes', if this is condition existed prior to admission with this current illness and remains an active medical condition."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -467,7 +467,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/73211009> ;
     skos:notation "comor_diabetes"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/ComorHypertensi> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/ComorHypertensi> a owl:Class ;
     rdfs:label "Hypertension"@en ;
     rdfs:comment "Indicate 'Yes', if this is condition existed prior to admission with this current illness and remains an active medical condition."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -482,7 +482,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/38341003> ;
     skos:notation "comor_hypertensi"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/ComorLiverdisease> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/ComorLiverdisease> a owl:Class ;
     rdfs:label "Liver disease"@en ;
     rdfs:comment "Indicate 'Yes', if this is condition existed prior to admission and is ongoing."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -497,7 +497,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/235856003> ;
     skos:notation "comor_liverdisease"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/ComorPrimaryimmuno> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/ComorPrimaryimmuno> a owl:Class ;
     rdfs:label "Primary immunodeficiency"@en ;
     rdfs:comment "Indicate 'Yes', if this is condition existed prior to admission with this current illness and remains an active medical condition."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -510,7 +510,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to immunodeficiency disease that arises independent of another pathologic process, disease, or injury."@en ;
     skos:notation "comor_primaryimmuno"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/ComorUnlisted> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/ComorUnlisted> a owl:Class ;
     rdfs:label "Other relevant comorbidity(s)"@en ;
     rdfs:comment "Indicate 'Yes', if this is condition(s) existed prior to admission with this current illness and remains an active medical condition."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -524,7 +524,7 @@ skos:notation a owl:AnnotationProperty .
     skos:exactMatch <http://snomed.info/id/398192003> ;
     skos:notation "comor_unlisted"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/ComplAnaemia> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/ComplAnaemia> a owl:Class ;
     rdfs:label "Anaemia"@en ;
     rdfs:comment "Indicate 'Yes', if the patient experienced this at any time during hospitalisation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -533,13 +533,13 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :ComplicationsSection ],
-        <https://w3id.org/arc/arcontology/questions/Anaemia> ;
+        <https://w3id.org/isaricarc/arcontology/questions/Anaemia> ;
     skos:definition "Defined as a reduction in the number of red blood cells, the amount of haemoglobin, and/or the volume of packed red blood cells. Signs and symptoms of anaemia may include pallor of the skin and mucous membranes, shortness of breath, palpitations of the heart, soft systolic murmurs, lethargy, and fatigability. The World Health Organization thresholds are used for defining anaemia, in adult males aged over 15 years anaemia is defined by a haemoglobin <130g/L (<8.1mmol/L); for non-pregnant females aged over 15 years thresholds are <120g/L (<7.4mmol/L), for children aged under 5 years and pregnant women as a haemoglobin <110 g/L (6.8 mmol/L)"@en ;
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C4229468>,
         <http://snomed.info/id/271737000> ;
     skos:notation "compl_anaemia"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/ComplCardiarrhy> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/ComplCardiarrhy> a owl:Class ;
     rdfs:label "Cardiac arrhythmia"@en ;
     rdfs:comment "Indicate 'Yes', if the patient experienced this at any time during hospitalisation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -548,13 +548,13 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :ComplicationsSection ],
-        <https://w3id.org/arc/arcontology/questions/CardiacArrhythmia> ;
+        <https://w3id.org/isaricarc/arcontology/questions/CardiacArrhythmia> ;
     skos:definition "Refers to any variation from the normal rate or rhythm (which may include the origin of the impulse and/or its subsequent propagation) in the heart, confirmed by electrocardiographic monitoring."@en ;
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C3275765>,
         <http://snomed.info/id/698247007> ;
     skos:notation "compl_cardiarrhy"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/ComplJaundice> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/ComplJaundice> a owl:Class ;
     rdfs:label "Jaundice"@en ;
     rdfs:comment "Indicate 'Yes', if the patient experienced this at any time during hospitalisation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -563,13 +563,13 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :ComplicationsSection ],
-        <https://w3id.org/arc/arcontology/questions/Jaundice> ;
+        <https://w3id.org/isaricarc/arcontology/questions/Jaundice> ;
     skos:definition "This refers to a clinical manifestation of hyperbilirubinemia, characterized by the yellowish staining of the skin, mucous membrane and/or sclera."@en ;
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C3549846>,
         <http://snomed.info/id/18165001> ;
     skos:notation "compl_jaundice"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/ComplUnlisted> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/ComplUnlisted> a owl:Class ;
     rdfs:label "Other complication(s)"@en ;
     rdfs:comment "Specify all other complication(s), not listed above, the patient experienced at any time during hospitalisation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -582,7 +582,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to other complication(s) not specified above."@en ;
     skos:notation "compl_unlisted"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/ComplUrineret> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/ComplUrineret> a owl:Class ;
     rdfs:label "Urinary retention"@en ;
     rdfs:comment "Indicate 'Yes', if the patient experienced this at any time during hospitalisation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -591,11 +591,11 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:hasValue :RenalGenitourinary ;
             owl:onProperty sulo:refersTo ],
-        <https://w3id.org/arc/arcontology/questions/UrinaryRetention> ;
+        <https://w3id.org/isaricarc/arcontology/questions/UrinaryRetention> ;
     skos:definition "This refers to accumulation of urine within the bladder because of the inability to urinate."@en ;
     skos:notation "compl_urineret"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/CritdCritcare> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/CritdCritcare> a owl:Class ;
     rdfs:label "Were advanced care (including acute organ support and critical care) therapeutic interventions administered on this date?"@en ;
     rdfs:comment "Indicate 'Yes', if any advanced care (including acute organ support and critical care) therapeutic intervention(s) or procedure(s) were administered between 00:00 and 24:00 hours on day of assessment."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -605,7 +605,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to any advanced care (including acute organ support and critical care) therapeutic intervention(s) that were administered between 00:00 and 24:00 hours on day of assessment. This section does not include any respiratory organ support intervention(s), which are recorded seperately."@en ;
     skos:notation "critd_critcare"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/DemogAge> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/DemogAge> a owl:Class ;
     rdfs:label "Age"@en ;
     rdfs:comment "For participants over the age of two years, please report age in years. For children under the age of two years, please report in months. For neonates below the age of one month, please report in days."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -616,7 +616,7 @@ skos:notation a owl:AnnotationProperty .
     skos:exactMatch <http://snomed.info/id/424144002> ;
     skos:notation "demog_age"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/DemogAgeUnits> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/DemogAgeUnits> a owl:Class ;
     rdfs:label "Age units"@en ;
     rdfs:comment "Select the most appropriate units for age."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -636,7 +636,7 @@ skos:notation a owl:AnnotationProperty .
     skos:exactMatch <http://snomed.info/id/424144002> ;
     skos:notation "demog_age_units"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/DemogCalcageDays> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/DemogCalcageDays> a owl:Class ;
     rdfs:label "Calculated Age (days)"@en ;
     rdfs:comment "Age is calculated, if the date of birth is known, as the difference between the date of birth and the most recent date of presentation or admission to the facility."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -647,7 +647,7 @@ skos:notation a owl:AnnotationProperty .
     skos:exactMatch <http://snomed.info/id/424144002> ;
     skos:notation "demog_calcage_days"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/DemogCountry> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/DemogCountry> a owl:Class ;
     rdfs:label "Country"@en ;
     rdfs:comment "Indicate the country of enrolment"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -666,7 +666,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to the country of enrolment"@en ;
     skos:notation "demog_country"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/DemogSex> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/DemogSex> a owl:Class ;
     rdfs:label "Sex at birth"@en ;
     rdfs:comment "Select the most appropriate option that represents the physical sexual characteristics at birth."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -686,7 +686,7 @@ skos:notation a owl:AnnotationProperty .
     skos:exactMatch <http://snomed.info/id/281053000> ;
     skos:notation "demog_sex"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/DemogSexOth> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/DemogSexOth> a owl:Class ;
     rdfs:label "Specify other sex at birth"@en ;
     rdfs:comment "If 'Other', specify the physical sexual characteristics at birth."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -697,7 +697,7 @@ skos:notation a owl:AnnotationProperty .
     skos:exactMatch <http://snomed.info/id/281053000> ;
     skos:notation "demog_sex_oth"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/DiagnPathounlist> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/DiagnPathounlist> a owl:Class ;
     rdfs:label "Other pathogen(s) detected"@en ;
     rdfs:comment "Specify other detected pathogens, not listed above."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -707,19 +707,19 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to the detection of other pathogens, not listed above."@en ;
     skos:notation "diagn_pathounlist"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/Drug14Ivfluid> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/Drug14Ivfluid> a owl:Class ;
     rdfs:label "Intravenous (parenteral) fluids"@en ;
     rdfs:comment "Indicate 'Yes' if the patient received intravenous fluids in the 7 days prior to this most recent admission / presentation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :MedicationPriorToAdmissionSection ],
-        <https://w3id.org/arc/arcontology/questions/IntravenousParenteralFluids> ;
+        <https://w3id.org/isaricarc/arcontology/questions/IntravenousParenteralFluids> ;
     skos:definition "Intravenous (IV) or parenteral fluids are prescribed as a replacement of fluid, electrolytes, calories, vitamins, and other nutritional substances. Intravenous fluids may be used for rehydration, maintenance requirements or resuscitation."@en ;
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/CL524079>,
         <http://snomed.info/id/354078009> ;
     skos:notation "drug14_ivfluid"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/Expo14ContactSetting> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/Expo14ContactSetting> a owl:Class ;
     rdfs:label "Contact setting"@en ;
     rdfs:comment "Select the most appropriate option that represents the contact setting"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -738,7 +738,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to the setting of contact with anyone presenting with similar symptoms or with known confirmed case, or with contaminated material from a suspected or confirmed case (e.g. body fluids, objects, bedding etc.)."@en ;
     skos:notation "expo14_contact_setting"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/Expo14Travel> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/Expo14Travel> a owl:Class ;
     rdfs:label "Did the patient travel outside of their home region in the past 14 days?"@en ;
     rdfs:comment "Indicate 'Yes', if the patient travelled to another city/town or region, another part of the country or abroad to another country within 14 days before symptoms relating to the current illness began."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -750,7 +750,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/129018004> ;
     skos:notation "expo14_travel"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/FollowDate> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/FollowDate> a owl:Class ;
     rdfs:label "Date of follow up"@en ;
     rdfs:comment "Enter the date of follow up. (Use the format DD/MM/YYYY)"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -760,7 +760,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to the date of the patient follow-up."@en ;
     skos:notation "follow_date"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/FollowOutcome> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/FollowOutcome> a owl:Class ;
     rdfs:label "Patient outcome"@en ;
     rdfs:comment "Select the single most appropriate option that represents the patient outcome."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -779,7 +779,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to an assessment of the patient outcome on follow-up."@en ;
     skos:notation "follow_outcome"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/IncluCase> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/IncluCase> a owl:Class ;
     rdfs:label "Case classification status"@en ;
     rdfs:comment "Select the most appropriate option that represents the status of the case."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -798,7 +798,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "Confirmed refers to a case that is laboratory confirmed and may fulfil the clinical criteria as described in the case definition. Probable refers to a clinically compatible illness that is epidemiologically linked to a confirmed case without laboratory confirmation of infection with pathogen of interest. Suspected refers to a clinically compatible illness without epidemiological link or laboratory confirmation. Discarded refers to a patient with a negative laboratory test and has failed to fulfil the criteria for a suspect, probable or confirmed case."@en ;
     skos:notation "inclu_case"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/IncluConsent> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/IncluConsent> a owl:Class ;
     rdfs:label "Participant (or their representative) has provided consent to participate in this study."@en ;
     rdfs:comment "Indicate 'Yes' if the patient or their representative has provided their informed consent for participation in this study."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -810,7 +810,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/61861000000100> ;
     skos:notation "inclu_consent"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/IncluConsentDate> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/IncluConsentDate> a owl:Class ;
     rdfs:label "Date of consent"@en ;
     rdfs:comment "Enter the date on which informed consent was given for the participants inclusion in this study. (Use the format DD/MM/YYYY)"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -821,7 +821,7 @@ skos:notation a owl:AnnotationProperty .
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C2985782> ;
     skos:notation "inclu_consent_date"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/IncluConsentWho> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/IncluConsentWho> a owl:Class ;
     rdfs:label "Consent provided by"@en ;
     rdfs:comment "Select the most appropriate option that represents who provided the consent for participation in this study."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -840,7 +840,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to who provided the consent for participation in this study."@en ;
     skos:notation "inclu_consent_who"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/IncluConsentdes> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/IncluConsentdes> a owl:Class ;
     rdfs:label "Consent:"@en ;
     rdfs:comment "Consent:"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -849,7 +849,7 @@ skos:notation a owl:AnnotationProperty .
         :DescriptiveQuestion ;
     skos:notation "inclu_consentdes"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/IncluDisease> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/IncluDisease> a owl:Class ;
     rdfs:label "Suspected or confirmed infection, condition, or clinical syndrom"@en ;
     rdfs:comment "If more than one infection is suspected, select the most likely and complete the PATHOGEN TESTING section with laboratory confirmation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -868,7 +868,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to any suspected or confirmed infection(s)."@en ;
     skos:notation "inclu_disease"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/IncluReason> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/IncluReason> a owl:Class ;
     rdfs:label "Is the suspected or confirmed infection, condition, or clinical syndrome the primary reason for hospital admission?"@en ;
     rdfs:comment "Indicate 'Yes' if suspected or confirmed infection with the pathogen of interest if the reason (indication) for the hospital admission. Indicate 'No' if the suspected or confirmed infection with the pathogen of interest is not the reason (indication) for hospital admission."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -878,17 +878,17 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to whether suspected or confirmed infection with the pathogen of interest if the reason (indication) for the hospital admission."@en ;
     skos:notation "inclu_reason"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/InterIvfluid> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/InterIvfluid> a owl:Class ;
     rdfs:label "Intravenous (parenteral) fluids"@en ;
     rdfs:comment "Indicate 'Yes', if the patient received intravenous fluids at any time during hospitalisation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :InterventionsSection ],
-        <https://w3id.org/arc/arcontology/questions/IntravenousParenteralFluids> ;
+        <https://w3id.org/isaricarc/arcontology/questions/IntravenousParenteralFluids> ;
     skos:definition "This refers to intravenous fluid which includes crystalloid, albumin, gelatin, starches or other solutions."@en ;
     skos:notation "inter_ivfluid"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/InterSuppleo2> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/InterSuppleo2> a owl:Class ;
     rdfs:label "Any supplemental oxygen?"@en ;
     rdfs:comment "Indicate 'Yes', if the patient experienced was given or prescribed supplemental oxygen therapy at any time during hospitalisation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -900,7 +900,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/250774007> ;
     skos:notation "inter_suppleo2"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/InterSuppleo2Dur> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/InterSuppleo2Dur> a owl:Class ;
     rdfs:label "Number of calendar days the patient received any respiratory support during admission"@en ;
     rdfs:comment "Write the total number of calendar days the patient received this respiratory support during admission (includes use at any time during admission)."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -910,7 +910,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to the total number of calendar days the patient received this respiratory support during admission (includes use at any time during admission)."@en ;
     skos:notation "inter_suppleo2_dur"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/LabsCreatinine> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/LabsCreatinine> a owl:Class ;
     rdfs:label "Creatinine"@en ;
     rdfs:comment "Write the serum creatinine"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -923,7 +923,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to creatinine level in blood."@en ;
     skos:notation "labs_creatinine"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/LabsCrp> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/LabsCrp> a owl:Class ;
     rdfs:label "C-reactive protein / CRP"@en ;
     rdfs:comment "Write the CRP."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -936,7 +936,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "C-reactive protein or CRP refers to the serum CRP."@en ;
     skos:notation "labs_crp"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/LabsHaemoGl> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/LabsHaemoGl> a owl:Class ;
     rdfs:label "Haemoglobin (g/L)"@en ;
     rdfs:comment "Write haemoglobin concentration level (g/L). If there are multiple, report the measure furthest from the normal physiological or laboratory range between 00:00 and 24:00 hours on day of assessment."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -951,7 +951,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/250220000> ;
     skos:notation "labs_haemo_gl"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/LabsPlatelets> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/LabsPlatelets> a owl:Class ;
     rdfs:label "Platelets"@en ;
     rdfs:comment "Write the platelet count. If there are multiple, report the measure furthest from the normal physiological or laboratory range between 00:00 and 24:00 hours on day of assessment."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -964,7 +964,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "Refers to the platelet count in blood."@en ;
     skos:notation "labs_platelets"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/LabsWbccount> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/LabsWbccount> a owl:Class ;
     rdfs:label "White blood cell (WBC) count (10^9/L)"@en ;
     rdfs:comment "Write the total white blood cell (WBC) count (10^9/L). If there are multiple, report the measure furthest from the normal physiological or laboratory range between 00:00 and 24:00 hours on day of assessment."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -979,7 +979,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/767002> ;
     skos:notation "labs_wbccount"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/MediFrequency> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/MediFrequency> a owl:Class ;
     rdfs:label "Frequency"@en ;
     rdfs:comment "Indicate the frequency of specified medicine administration in a 24-hour period (00:00 to 24:00 hours). Examples include 'every 4 hours', 'twice daily' etc."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -989,7 +989,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "Refers to the frequency of specified medicine administration in a 24-hour period (00:00 to 24:00 hours). Examples include 'every 4 hours', 'twice daily' etc."@en ;
     skos:notation "medi_frequency"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/MediMedstartdate> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/MediMedstartdate> a owl:Class ;
     rdfs:label "Date medication started / first dose"@en ;
     rdfs:comment "Enter the date when the medication was started / first dose was given. (Use the format DD/MM/YYYY)"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1000,7 +1000,7 @@ skos:notation a owl:AnnotationProperty .
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C5236155> ;
     skos:notation "medi_medstartdate"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/MediMedtype> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/MediMedtype> a owl:Class ;
     rdfs:label "Select agents administered while hospitalised or at discharge (one form per medication)"@en ;
     rdfs:comment "Indicate the type of agent, for all medications administered any time during the patient's admission in the clinical facility (hospital), including in the emergency department, and prescribed on discharge."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1019,7 +1019,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to all medications administered any time during the patient's admission in the clinical facility (hospital), including in the emergency department, and prescribed on discharge."@en ;
     skos:notation "medi_medtype"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/MediRoute> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/MediRoute> a owl:Class ;
     rdfs:label "Medication route"@en ;
     rdfs:comment "Select the single most appropriate option which represents the route of administration of the medication."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1038,7 +1038,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers ot the route of administration of the medication."@en ;
     skos:notation "medi_route"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/MediUnits> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/MediUnits> a owl:Class ;
     rdfs:label "Units"@en ;
     rdfs:comment "Write the units of the dosage."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1057,77 +1057,77 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to the dosage of the medication administered any time during the patient's admission in the clinical facility (hospital), including in the emergency department, and prescribed on discharge."@en ;
     skos:notation "medi_units"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/NbornAnaemia> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/NbornAnaemia> a owl:Class ;
     rdfs:label "Anaemia"@en ;
     rdfs:comment "Anaemia"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :NewbornSignsAndSymptomsSection ],
-        <https://w3id.org/arc/arcontology/questions/Anaemia> ;
+        <https://w3id.org/isaricarc/arcontology/questions/Anaemia> ;
     skos:definition "This refers to a reduction in the number of red blood cells, the amount of haemoglobin, and/or the volume of packed red blood cells relative to neonatal reference ranges."@en ;
     skos:notation "nborn_anaemia"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/NbornApnoea> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/NbornApnoea> a owl:Class ;
     rdfs:label "Apnoea"@en ;
     rdfs:comment "Apnoea"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :NewbornSignsAndSymptomsSection ],
-        <https://w3id.org/arc/arcontology/questions/Apnoea> ;
+        <https://w3id.org/isaricarc/arcontology/questions/Apnoea> ;
     skos:definition "Defined as a transient absence in spontaneous respiration."@en ;
     skos:notation "nborn_apnoea"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/NbornConjunctiv> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/NbornConjunctiv> a owl:Class ;
     rdfs:label "Conjunctivitis"@en ;
     rdfs:comment "Conjunctivitis"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :NewbornSignsAndSymptomsSection ],
-        <https://w3id.org/arc/arcontology/questions/Conjunctivitis> ;
+        <https://w3id.org/isaricarc/arcontology/questions/Conjunctivitis> ;
     skos:definition "Defined as inflammation of the conjunctiva"@en ;
     skos:notation "nborn_conjunctiv"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/NbornDiarrhoea> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/NbornDiarrhoea> a owl:Class ;
     rdfs:label "Diarrhoea"@en ;
     rdfs:comment "Diarrhoea"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :NewbornSignsAndSymptomsSection ],
-        <https://w3id.org/arc/arcontology/questions/Diarrhoea> ;
+        <https://w3id.org/isaricarc/arcontology/questions/Diarrhoea> ;
     skos:definition "In neonates, diarrhoea refers to a change in stool frequency or consistency compared with the infant’s normal pattern."@en ;
     skos:notation "nborn_diarrhoea"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/NbornJaund> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/NbornJaund> a owl:Class ;
     rdfs:label "Jaundice"@en ;
     rdfs:comment "Jaundice"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :NewbornSignsAndSymptomsSection ],
-        <https://w3id.org/arc/arcontology/questions/Jaundice> ;
+        <https://w3id.org/isaricarc/arcontology/questions/Jaundice> ;
     skos:definition "Defined as a clinical manifestation of hyperbilirubinemia, characterized by the yellowish staining of the skin, mucous membrane and/or sclera."@en ;
     skos:notation "nborn_jaund"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/NbornSkinpallor> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/NbornSkinpallor> a owl:Class ;
     rdfs:label "Skin pallor"@en ;
     rdfs:comment "Skin pallor"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :NewbornSignsAndSymptomsSection ],
-        <https://w3id.org/arc/arcontology/questions/SkinPallor> ;
+        <https://w3id.org/isaricarc/arcontology/questions/SkinPallor> ;
     skos:definition "This refers to unnatural pale appearance of the skin."@en ;
     skos:notation "nborn_skinpallor"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/NbornVomit> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/NbornVomit> a owl:Class ;
     rdfs:label "Vomiting"@en ;
     rdfs:comment "Vomiting"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :NewbornSignsAndSymptomsSection ],
-        <https://w3id.org/arc/arcontology/questions/Vomiting> ;
+        <https://w3id.org/isaricarc/arcontology/questions/Vomiting> ;
     skos:definition "Defined as the expulsion of the stomach or small intestines through the mouth."@en ;
     skos:notation "nborn_vomit"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/OutcoDate> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/OutcoDate> a owl:Class ;
     rdfs:label "Outcome date"@en ;
     rdfs:comment "Enter the date of the outcome. (Use the format DD/MM/YYYY)"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1137,7 +1137,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to the date of the outcome."@en ;
     skos:notation "outco_date"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/OutcoOutcome> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/OutcoOutcome> a owl:Class ;
     rdfs:label "Outcome"@en ;
     rdfs:comment "Select the outcome that is true on the outcome date. Palliative care includes palliative discharge."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1156,7 +1156,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to the outcome."@en ;
     skos:notation "outco_outcome"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/PregGeswek> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/PregGeswek> a owl:Class ;
     rdfs:label "Gestational weeks at presentation"@en ;
     rdfs:comment "Indicate the estimated gestational age of the foetus (in weeks)."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1168,7 +1168,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/57036006> ;
     skos:notation "preg_geswek"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/PregPostpartum> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/PregPostpartum> a owl:Class ;
     rdfs:label "Post-partum (within 6 weeks of delivery)"@en ;
     rdfs:comment "Indicate 'Yes', if the patient is in post-partum period (within 6 weeks of delivery)."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1180,7 +1180,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/86569001> ;
     skos:notation "preg_postpartum"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/PregPregnant> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/PregPregnant> a owl:Class ;
     rdfs:label "Pregnant"@en ;
     rdfs:comment "Indicate 'Yes', if the patient is pregnant at presentation. If the patient is of fertile age with no negative pregnancy test select 'Unknown'."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1192,7 +1192,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/77386006> ;
     skos:notation "preg_pregnant"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/PresAdm> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/PresAdm> a owl:Class ;
     rdfs:label "Admitted to hospital"@en ;
     rdfs:comment "Indicate 'Yes', if that patient was admitted to your site."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1203,7 +1203,7 @@ skos:notation a owl:AnnotationProperty .
     skos:exactMatch <http://snomed.info/id/32485007> ;
     skos:notation "pres_adm"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/PresAdmTime> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/PresAdmTime> a owl:Class ;
     rdfs:label "Time of hospital admission"@en ;
     rdfs:comment "Enter the time of admission to your site. (Use 24-hour format (00:00 - 24:00 hours))"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1213,7 +1213,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to admission of the patient to your site for the current illness."@en ;
     skos:notation "pres_adm_time"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/PresDate> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/PresDate> a owl:Class ;
     rdfs:label "Most recent presentation/admission date at this facility"@en ;
     rdfs:comment "Enter the date of hospitalisation / admission to your site. (Use the format DD/MM/YYYY)"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1224,7 +1224,7 @@ skos:notation a owl:AnnotationProperty .
     skos:exactMatch <http://snomed.info/id/32485007> ;
     skos:notation "pres_date"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/PresFirstsym> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/PresFirstsym> a owl:Class ;
     rdfs:label "Symptom(s) during first 24 hours of illness (select all that apply)"@en ;
     rdfs:comment "Select all symptoms which the patient experienced during the first 24 hours of illness (select all that apply)."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1243,7 +1243,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to the first symptom, or symptoms (if multiple occurred at the same time), that you clinically believe was related to this episode of illness."@en ;
     skos:notation "pres_firstsym"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/PresOnsetdate> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/PresOnsetdate> a owl:Class ;
     rdfs:label "Onset date of first / earliest symptom"@en ;
     rdfs:comment "Enter the date of the first symptom that you clinically believe was related to this episode of illness. (Use the format DD/MM/YYYY)"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1254,7 +1254,7 @@ skos:notation a owl:AnnotationProperty .
     skos:exactMatch <http://snomed.info/id/405795006> ;
     skos:notation "pres_onsetdate"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/PresSymptpres> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/PresSymptpres> a owl:Class ;
     rdfs:label "Symptomatic at initial presentation?"@en ;
     rdfs:comment "Indicate 'Yes', if the patient was symptomatic at the initial presentation."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1264,7 +1264,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to whether the patient was symptomatic at the initial presentation."@en ;
     skos:notation "pres_symptpres"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/SignAnaemia> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/SignAnaemia> a owl:Class ;
     rdfs:label "Anaemia"@en ;
     rdfs:comment "Indicate 'Yes', if the patient experienced this between 00:00 to 24:00 on day of assessment."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1273,11 +1273,11 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:hasValue :Haematology ;
             owl:onProperty sulo:refersTo ],
-        <https://w3id.org/arc/arcontology/questions/Anaemia> ;
+        <https://w3id.org/isaricarc/arcontology/questions/Anaemia> ;
     skos:definition "This refers to a reduction in the number of red blood cells, the amount of hemoglobin, and/or the volume of packed red blood cells. Common manifestations include pallor, fatigue, dizziness, shortness of breath, and tachycardia."@en ;
     skos:notation "sign_anaemia"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/SignApnoea> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/SignApnoea> a owl:Class ;
     rdfs:label "Apnoea"@en ;
     rdfs:comment "Indicate 'Yes', if the patient experienced this between 00:00 to 24:00 on day of assessment."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1286,11 +1286,11 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:hasValue :Respiratory ;
             owl:onProperty sulo:refersTo ],
-        <https://w3id.org/arc/arcontology/questions/Apnoea> ;
+        <https://w3id.org/isaricarc/arcontology/questions/Apnoea> ;
     skos:definition "Defined as a transient absence in spontaneous respiration."@en ;
     skos:notation "sign_apnoea"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/SignArrhythmia> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/SignArrhythmia> a owl:Class ;
     rdfs:label "Cardiac arrhythmia"@en ;
     rdfs:comment "Indicate 'Yes', if the patient experienced this between 00:00 to 24:00 on day of assessment."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1299,11 +1299,11 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:hasValue :Cardiovascular ;
             owl:onProperty sulo:refersTo ],
-        <https://w3id.org/arc/arcontology/questions/CardiacArrhythmia> ;
+        <https://w3id.org/isaricarc/arcontology/questions/CardiacArrhythmia> ;
     skos:definition "Refers to an abnormality in rhythm of heartbeat, including rate, regularity, and/or sequence of activation abnormalities"@en ;
     skos:notation "sign_arrhythmia"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/SignConjunctiv> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/SignConjunctiv> a owl:Class ;
     rdfs:label "Conjunctivitis"@en ;
     rdfs:comment "Indicate 'Yes', if the patient experienced this between 00:00 to 24:00 on day of assessment."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1312,12 +1312,12 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :SignsSection ],
-        <https://w3id.org/arc/arcontology/questions/Conjunctivitis> ;
+        <https://w3id.org/isaricarc/arcontology/questions/Conjunctivitis> ;
     skos:definition "Defined as inflammation of the conjunctiva"@en ;
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C4011653> ;
     skos:notation "sign_conjunctiv"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/SignJaund> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/SignJaund> a owl:Class ;
     rdfs:label "Jaundice"@en ;
     rdfs:comment "Indicate 'Yes', if the patient experienced this between 00:00 to 24:00 on day of assessment."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1326,19 +1326,19 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :SignsSection ],
-        <https://w3id.org/arc/arcontology/questions/Jaundice> ;
+        <https://w3id.org/isaricarc/arcontology/questions/Jaundice> ;
     skos:definition "Defined as a clinical manifestation of hyperbilirubinemia, characterized by the yellowish staining of the skin, mucous membrane and/or sclera."@en ;
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C3549846> ;
     skos:notation "sign_jaund"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/Subjid> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/Subjid> a owl:Class ;
     rdfs:label "Participant Identification Number (PIN)"@en ;
     rdfs:comment "Write the Participant Identification Number (PIN)."@en ;
     rdfs:subClassOf :DescriptiveQuestion ;
     skos:definition "The Participant Identification Number or PIN is a unique number used to identify the patient's (participant's) data."@en ;
     skos:notation "subjid"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/SymptDiarrhoea> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/SymptDiarrhoea> a owl:Class ;
     rdfs:label "Diarrhoea"@en ;
     rdfs:comment "Indicate 'Yes', if the patient experienced this between 00:00 to 24:00 on day of assessment."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1347,12 +1347,12 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :SymptomsSection ],
-        <https://w3id.org/arc/arcontology/questions/Diarrhoea> ;
+        <https://w3id.org/isaricarc/arcontology/questions/Diarrhoea> ;
     skos:definition "Defined as three or more loose or liquid bowel movement per day (or more frequent passage than is normal for the individual)."@en ;
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C3554472> ;
     skos:notation "sympt_diarrhoea"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/SymptDn4Notes> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/SymptDn4Notes> a owl:Class ;
     rdfs:label "Clinical notes (optional)"@en ;
     rdfs:comment "Clinical notes (optional)"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1361,7 +1361,7 @@ skos:notation a owl:AnnotationProperty .
         :DescriptiveQuestion ;
     skos:notation "sympt_dn4_notes"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/SymptSkinpallor> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/SymptSkinpallor> a owl:Class ;
     rdfs:label "Skin pallor"@en ;
     rdfs:comment "Indicate 'Yes', if the patient experienced this between 00:00 to 24:00 on day of assessment."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1370,11 +1370,11 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :SymptomsSection ],
-        <https://w3id.org/arc/arcontology/questions/SkinPallor> ;
+        <https://w3id.org/isaricarc/arcontology/questions/SkinPallor> ;
     skos:definition "This refers to unnatural pale appearance of the skin."@en ;
     skos:notation "sympt_skinpallor"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/SymptUrine> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/SymptUrine> a owl:Class ;
     rdfs:label "Urinary retention"@en ;
     rdfs:comment "Indicate 'Yes', if the patient experienced this between 00:00 to 24:00 on day of assessment."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1383,12 +1383,12 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:hasValue :Genitourinary ;
             owl:onProperty sulo:refersTo ],
-        <https://w3id.org/arc/arcontology/questions/UrinaryRetention> ;
+        <https://w3id.org/isaricarc/arcontology/questions/UrinaryRetention> ;
     skos:definition "Defined as the accumulation of urine within the bladder because of the inability to urinate."@en ;
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C0080274> ;
     skos:notation "sympt_urine"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/SymptVomit> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/SymptVomit> a owl:Class ;
     rdfs:label "Vomiting"@en ;
     rdfs:comment "Indicate 'Yes', if the patient experienced this between 00:00 to 24:00 on day of assessment."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1397,12 +1397,12 @@ skos:notation a owl:AnnotationProperty .
         [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :SymptomsSection ],
-        <https://w3id.org/arc/arcontology/questions/Vomiting> ;
+        <https://w3id.org/isaricarc/arcontology/questions/Vomiting> ;
     skos:definition "Defined as the expulsion of the stomach or small intestines through the mouth."@en ;
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C4230730> ;
     skos:notation "sympt_vomit"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/TestPathtested> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/TestPathtested> a owl:Class ;
     rdfs:label "Pathogen tested / detected"@en ;
     rdfs:comment "Indicate the pathogen(s) which were tested for using the biological sample."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1421,7 +1421,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to the pathogen(s) tested for using the biological sample."@en ;
     skos:notation "test_pathtested"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/TestResult> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/TestResult> a owl:Class ;
     rdfs:label "Pathogen test result"@en ;
     rdfs:comment "Select the single most appropriate option that represents results of the pathogen(s) tested for using the biological sample."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1440,19 +1440,19 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to the results of the pathogen(s) tested for using the biological sample."@en ;
     skos:notation "test_result"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/TreatFluidParent> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/TreatFluidParent> a owl:Class ;
     rdfs:label "Intravenous (parenteral) fluids"@en ;
     rdfs:comment "Indicate 'Yes', if the patient received intravenous fluids between 00:00 and 24:00 hours on the day of assessment."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty sulo:isPartOf ;
             owl:someValuesFrom :TreatmentsAndInterventionsSection ],
-        <https://w3id.org/arc/arcontology/questions/IntravenousParenteralFluids> ;
+        <https://w3id.org/isaricarc/arcontology/questions/IntravenousParenteralFluids> ;
     skos:definition "This refers to intravenous fluids, adminstered via a central or peripheral catheter into the venous system, for fluid resuscitation or replacement of electrolytes, calories, vitamins, or other medical reasons. Examples: 0.9% Sodium Chloride (Normal Saline), 5% Glucose (Dextrose 5% in Water), Albumin etc."@en ;
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C2735346>,
         <http://snomed.info/id/118431008> ;
     skos:notation "treat_fluid_parent"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/TreatImv> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/TreatImv> a owl:Class ;
     rdfs:label "Invasive ventilation"@en ;
     rdfs:comment "Indicate 'Yes', if this mode of respiratory support was used to deliver supplemental oxygen to the patient between 00:00 and 24:00 hours on day of assessment."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1464,7 +1464,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/1258985005> ;
     skos:notation "treat_imv"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/VacciCovid19> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/VacciCovid19> a owl:Class ;
     rdfs:label "Vaccinated for COVID-19 (ever)"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has ever received a vaccine targetted against SARS-Cov-2"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1474,7 +1474,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "Ever received a vaccine targeted against SARS-Cov-2. Examples include Spikevax (Moderna), Comirnaty (Pfizer/BioNTech), Nuvaxovid (Novavax), Vaxzevria (AstraZeneca/Oxford), Janssen COVID-19 Vaccine (Johnson & Johnson), Valneva (Valneva)."@en ;
     skos:notation "vacci_covid19"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/VacciCovid19Date1> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/VacciCovid19Date1> a owl:Class ;
     rdfs:label "Date of first COVID-19 vaccine"@en ;
     rdfs:comment "Enter the date of first COVID-19 vaccine. If the precise date is unknown, enter an estimate. (Use the format DD/MM/YYYY)"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1484,7 +1484,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to the date on which the first dose of COVID-19 vaccine was received in the format DD/MM/YYYY.  If precise date unknown, estimate."@en ;
     skos:notation "vacci_covid19_date1"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/VitalHighesttem> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/VitalHighesttem> a owl:Class ;
     rdfs:label "Highest temperature"@en ;
     rdfs:comment "Enter the highest peripheral body temperature recorded between 00:00 and 24:00 on day of assessment."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1494,7 +1494,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "Refers to the highest peripheral body temperature (rectal if <3 months) between 00:00 and 24:00 on day of assessment."@en ;
     skos:notation "vital_highesttem"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/VitalHighesttemUnits> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/VitalHighesttemUnits> a owl:Class ;
     rdfs:label "Highest temperature (select units)"@en ;
     rdfs:comment "Highest temperature (select units)"@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1512,7 +1512,7 @@ skos:notation a owl:AnnotationProperty .
         :ListQuestionSingle ;
     skos:notation "vital_highesttem_units"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/VitalHr> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/VitalHr> a owl:Class ;
     rdfs:label "Heart Rate (bpm)"@en ;
     rdfs:comment "Enter the heart rate measured in beats per minute. Record the value furthest from normal range between 00:00 to 24:00 on day of assessment."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1522,7 +1522,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "Refers to heart rate measured in beats per minute. This may be measured manually or by electronic monitoring."@en ;
     skos:notation "vital_hr"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/VitalRr> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/VitalRr> a owl:Class ;
     rdfs:label "Respiratory Rate (breaths/min)"@en ;
     rdfs:comment "Enter the respiratory rate measured in breaths per minute. Record the value furthest from normal range between 00:00 to 24:00 on day of assessment. If both abnormal low and high rate observed, record the abnormally high rate."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1532,7 +1532,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "Refers to respiratory rate in breaths per minute. Manual rather than electronic measurement is preferred where possible (this is achieved by counting the number of breaths for one minute, counting how many times the chest rises within this time period).  If both abnormal low and high rate observed, record the abnormally high rate."@en ;
     skos:notation "vital_rr"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/VitalSpo2room> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/VitalSpo2room> a owl:Class ;
     rdfs:label "Oxygen saturation at room air (no oxygen support) (%)"@en ;
     rdfs:comment "Indicate the measurement of oxygen saturation at room air with no oxygen support."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -1542,7 +1542,7 @@ skos:notation a owl:AnnotationProperty .
     skos:definition "This refers to the measurement of the ratio of oxygenated hemoglobin to total hemoglobin in the blood, measured at room air with no oxygen support."@en ;
     skos:notation "vital_spo2room"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/VitalSystolicbp> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/VitalSystolicbp> a owl:Class ;
     rdfs:label "Systolic BP (mmHg)"@en ;
     rdfs:comment "Enter the systolic blood pressure measured in millimetres of mercury (mmHg). Record the systolic blood pressure from the observation with the lowest mean arterial pressure (MAP) (if mean arterial pressure has not been calculated, report the measurement with lowest systolic blood pressure) that occurred between 00:00 to 24:00 on day of assessment."@en ;
     rdfs:subClassOf [ a owl:Restriction ;
@@ -9272,7 +9272,7 @@ skos:notation a owl:AnnotationProperty .
     rdfs:comment "VACCINATION"@en ;
     rdfs:subClassOf :ARCSection .
 
-<https://w3id.org/arc/arcontology/questions/Apnoea> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/Apnoea> a owl:Class ;
     rdfs:label "Apnoea"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf :YNUQuestion ;
@@ -9281,7 +9281,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/1023001> ;
     skos:notation "adsign_apnoea"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/CardiacArrhythmia> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/CardiacArrhythmia> a owl:Class ;
     rdfs:label "Cardiac arrhythmia"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf :YNUQuestion ;
@@ -9291,7 +9291,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/698247007> ;
     skos:notation "adsign_arrhythmia"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/Conjunctivitis> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/Conjunctivitis> a owl:Class ;
     rdfs:label "Conjunctivitis"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf :YNUQuestion ;
@@ -9300,7 +9300,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/9826008> ;
     skos:notation "adsign_conjunctiv"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/Diarrhoea> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/Diarrhoea> a owl:Class ;
     rdfs:label "Diarrhoea"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf :YNUQuestion ;
@@ -9309,7 +9309,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/62315008> ;
     skos:notation "adsym_diarrhoea"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/IntravenousParenteralFluids> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/IntravenousParenteralFluids> a owl:Class ;
     rdfs:label "Intravenous (parenteral) fluids"@en ;
     rdfs:comment "Indicate 'Yes' if the patient received intravenous fluids in the 7 days prior to this most recent admission / presentation."@en ;
     rdfs:subClassOf :YNUQuestion ;
@@ -9320,7 +9320,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/354078009> ;
     skos:notation "drug14_ivfluid"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/SkinPallor> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/SkinPallor> a owl:Class ;
     rdfs:label "Skin pallor"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf :YNUQuestion ;
@@ -9328,7 +9328,7 @@ skos:notation a owl:AnnotationProperty .
     skos:exactMatch <http://purl.bioontology.org/ontology/UMLS/C0241137> ;
     skos:notation "adsym_skinpallor"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/UrinaryRetention> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/UrinaryRetention> a owl:Class ;
     rdfs:label "Urinary retention"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf :YNUQuestion ;
@@ -9337,7 +9337,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/267064002> ;
     skos:notation "adsym_urine"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/Vomiting> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/Vomiting> a owl:Class ;
     rdfs:label "Vomiting"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf :YNUQuestion ;
@@ -9415,7 +9415,7 @@ skos:notation a owl:AnnotationProperty .
             owl:onProperty sulo:hasItem ],
         :AnswerOptionCollection .
 
-<https://w3id.org/arc/arcontology/questions/Anaemia> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/Anaemia> a owl:Class ;
     rdfs:label "Anaemia"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf :YNUQuestion ;
@@ -9425,7 +9425,7 @@ skos:notation a owl:AnnotationProperty .
         <http://snomed.info/id/271737000> ;
     skos:notation "adsign_anaemia"^^xsd:string .
 
-<https://w3id.org/arc/arcontology/questions/Jaundice> a owl:Class ;
+<https://w3id.org/isaricarc/arcontology/questions/Jaundice> a owl:Class ;
     rdfs:label "Jaundice"@en ;
     rdfs:comment "Indicate 'Yes', if the patient has experienced this at any time from onset of this illness to presentation."@en ;
     rdfs:subClassOf :YNUQuestion ;

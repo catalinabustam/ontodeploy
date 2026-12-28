@@ -1,4 +1,4 @@
-# https://w3id.org/arc/
+# https://w3id.org/isaricarc/
 
 Redirects for the ontology collection `arc`, published from https://github.com/catalinabustam/ontodeploy.
 

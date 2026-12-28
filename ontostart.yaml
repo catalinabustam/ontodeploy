@@ -1,5 +1,5 @@
 # Run `ontostart init` (see README.md) to fill in this file.
-w3id: arc                                    # https://w3id.org/arc/
+w3id: isaricarc                                    # https://w3id.org/isaricarc/
 pages: https://catalinabustam.github.io/ontodeploy
 gist_id: ""                                       # badges; empty disables them
 sandbox: false
